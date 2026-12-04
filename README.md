@@ -4,6 +4,7 @@ A question-answering assistant for the Compiler Design textbook by Aho et al. (t
 
 It runs on open-source models, so no paid APIs are needed.
 
+**Colab Notebook:** [Open here](YOUR_NOTEBOOK_LINK_HERE)
 
 ---
 
@@ -54,6 +55,13 @@ If either check fails, the assistant replies: "I do not know the answer because 
 
 ## Usage
 
+### Google Colab
+
+1. Open the notebook using the link above.
+2. Select a GPU: **Runtime → Change runtime type → T4 GPU**.
+3. Click **Runtime → Run all** and upload the textbook PDF when asked.
+4. Type your questions in the input box.
+
 ### Local
 
 ```bash
@@ -69,14 +77,16 @@ Place the textbook PDF in the project folder as `aho_compilers.pdf`. The PDF is 
 | `--rebuild` | Rebuild the index from the PDF                   |
 | `--debug`   | Show the similarity score and check results      |
 
-The similarity threshold can be adjusted with `MIN_RELEVANCE` at the top of the script.
+The similarity threshold can be adjusted with `MIN_SIMILARITY` at the top of the script.
 
 ---
 
 ## Project Structure
 
 ```
-├── RAG_Compiler_TB.py   # RAG pipeline and question loop
+├── notebook/
+│   └── RAG_Compiler_TB.ipynb   # Colab notebook
+├── RAG_Compiler_TB.py          # RAG pipeline and question loop
 ├── requirements.txt
 └── README.md
 ```

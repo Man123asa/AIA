@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+sentence-transformers
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pymupdf

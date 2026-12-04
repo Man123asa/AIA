@@ -1,0 +1,14 @@
+# Textbook (not included in the repository)
+*.pdf
+
+# Generated vector index
+faiss_index/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/

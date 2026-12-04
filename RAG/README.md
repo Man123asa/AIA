@@ -4,7 +4,7 @@ A question-answering assistant for the Compiler Design textbook by Aho et al. (t
 
 It runs on open-source models, so no paid APIs are needed.
 
-**Colab Notebook:** [Open here](YOUR_NOTEBOOK_LINK_HERE)
+**Colab Notebook:** [Open here](https://colab.research.google.com/drive/1S-KYqkVezxyeXyZoqTuSxF2jdSrlVRNM?usp=sharing)
 
 ---
 
